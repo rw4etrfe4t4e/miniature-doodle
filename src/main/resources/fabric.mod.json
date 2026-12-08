@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "anchor_optimizer",
+	"version": "${version}",
+	"name": "Anchor Optimizer",
+	"description": "Smooths out lag from respawn anchor explosions by spreading them across ticks. Includes an in-game menu for anchor speed (1x, 2x, 4x, 8x).",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.anchoroptimizer.AnchorOptimizer"],
+		"client": ["com.anchoroptimizer.client.AnchorOptimizerClient"]
+	},
+	"mixins": ["anchor_optimizer.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
